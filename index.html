@@ -638,7 +638,7 @@
 
         @media print {
             @page {
-                margin: 1.4cm 1.6cm;
+                margin: 1.1cm 1.4cm;
             }
 
             :root {
@@ -649,8 +649,8 @@
             }
 
             body {
-                font-size: 10pt;
-                line-height: 1.45;
+                font-size: 9.5pt;
+                line-height: 1.4;
                 background: #fff;
             }
 
@@ -732,12 +732,12 @@
             }
 
             .section {
-                padding-block: 0.9rem;
+                padding-block: 0.7rem;
                 break-inside: auto;
             }
 
             .section-title {
-                margin-bottom: 0.6rem;
+                margin-bottom: 0.45rem;
                 color: #000;
             }
 
@@ -773,8 +773,8 @@
                 break-after: avoid;
             }
 
-            #skills,
-            #education {
+            #education,
+            .skills div {
                 break-inside: avoid;
             }
 
@@ -789,6 +789,19 @@
                 border-bottom: 1px solid var(--line);
                 box-shadow: none;
                 background: none;
+            }
+
+            .project h3 {
+                margin-bottom: 0.1rem;
+            }
+
+            .project__kind {
+                margin: 0;
+            }
+
+            .entry__head + .entry__where,
+            .entry__where {
+                margin-top: 0;
             }
 
             .meta a::after {
@@ -907,7 +920,7 @@
                 <div><dt>Data</dt><dd>MySQL, MongoDB, Redis, Sidekiq, MLS data feeds (RETS, RESO Web API)</dd></div>
                 <div><dt>Cloud &amp; operations</dt><dd>AWS (S3, Lambda), Heroku, WP Engine, Cloudflare DNS, Mailgun, staging-to-production releases, outage troubleshooting</dd></div>
                 <div><dt>Web platforms</dt><dd>WordPress (custom themes and plugins, ACF, Gutenberg), Tailwind CSS, accessibility (WCAG AA)</dd></div>
-                <div><dt>Quality &amp; tooling</dt><dd>Git &amp; GitHub, PHPUnit, ESLint, code review, Node.js build tooling</dd></div>
+                <div><dt>Quality &amp; tooling</dt><dd>Git &amp; GitHub, PHPUnit, ESLint, Puppeteer, axe-core, code review, Node.js build tooling</dd></div>
                 <div><dt>Earlier experience</dt><dd>ASP.NET, IIS, Python (FastAPI), Amazon Chime SDK</dd></div>
             </dl>
         </section>
@@ -915,7 +928,7 @@
         <!-- Projects -->
         <section class="section wrap" id="projects" aria-labelledby="projects-title">
             <h2 id="projects-title" class="section-title">Selected projects</h2>
-            <p class="section-note">Two recent client builds, rebranded with fictional content so the code and live demos can be public.</p>
+            <p class="section-note">Recent work with public code. The two websites are client builds, rebranded with fictional content so the code and live demos can be public.</p>
 
             <article class="project">
                 <a class="project__media" href="https://cntran.github.io/northwater-wp-theme/" tabindex="-1" aria-hidden="true">
@@ -951,6 +964,45 @@
                     <p class="links">
                         <a href="https://cntran.github.io/halvard-wp-theme/">Live demo<span class="sr-only">: Halvard Advisory</span> <span aria-hidden="true">↗</span></a>
                         <a href="https://github.com/cntran/halvard-wp-theme">Source<span class="sr-only">: Halvard Advisory</span> <span aria-hidden="true">↗</span></a>
+                    </p>
+                </div>
+            </article>
+
+            <article class="project">
+                <a class="project__media" href="https://cntran.github.io/wcag-audit-tool/samples/w3c-bad-demo-checklist.html" tabindex="-1" aria-hidden="true">
+                    <img src="assets/img/wcag-audit-600.webp" srcset="assets/img/wcag-audit-600.webp 600w, assets/img/wcag-audit-1200.webp 1200w" sizes="(min-width: 56rem) 34rem, calc(100vw - 4.5rem)" decoding="async" width="1200" height="680" alt="" loading="lazy">
+                </a>
+                <div class="project__body">
+                    <h3>WCAG Audit Tool</h3>
+                    <p class="project__kind">Accessibility auditor · Node.js, Express, Puppeteer, axe-core</p>
+                    <ul class="entry__points">
+                        <li>Crawls a whole site (links, sitemaps and robots.txt rules) and tests every page against WCAG 2.2 A/AA/AAA in parallel headless browsers.</li>
+                        <li>Adds checks automated rules miss: reflow at 320px, visible keyboard focus and keyboard traps.</li>
+                        <li>Produces a client-ready PDF report with severity-ranked, de-duplicated findings, plus an interactive developer checklist that works offline; blocks private-network URLs to prevent SSRF.</li>
+                    </ul>
+                    <p class="links">
+                        <a href="https://cntran.github.io/wcag-audit-tool/samples/w3c-bad-demo-report.pdf">Sample report<span class="sr-only">: WCAG Audit Tool</span> <span aria-hidden="true">↗</span></a>
+                        <a href="https://cntran.github.io/wcag-audit-tool/samples/w3c-bad-demo-checklist.html">Sample checklist<span class="sr-only">: WCAG Audit Tool</span> <span aria-hidden="true">↗</span></a>
+                        <a href="https://github.com/cntran/wcag-audit-tool">Source<span class="sr-only">: WCAG Audit Tool</span> <span aria-hidden="true">↗</span></a>
+                    </p>
+                </div>
+            </article>
+
+            <article class="project">
+                <a class="project__media" href="https://cntran.github.io/simple-vanilla-cookie-consent/demo/" tabindex="-1" aria-hidden="true">
+                    <img src="assets/img/cookie-consent-600.webp" srcset="assets/img/cookie-consent-600.webp 600w, assets/img/cookie-consent-1200.webp 1200w" sizes="(min-width: 56rem) 34rem, calc(100vw - 4.5rem)" decoding="async" width="1200" height="680" alt="" loading="lazy">
+                </a>
+                <div class="project__body">
+                    <h3>Simple Vanilla Cookie Consent</h3>
+                    <p class="project__kind">WordPress plugin · PHP, vanilla JavaScript</p>
+                    <ul class="entry__points">
+                        <li>Consent banner and accessible preferences panel that hold back analytics, marketing and preference scripts until the visitor opts in to each category.</li>
+                        <li>Supports Google Consent Mode v2, the Global Privacy Control signal and a California "Do Not Sell or Share" opt-out.</li>
+                        <li>Includes an admin scanner that finds scripts loading outside the consent flow, and a consent audit log with hashed IPs and a retention policy.</li>
+                    </ul>
+                    <p class="links">
+                        <a href="https://cntran.github.io/simple-vanilla-cookie-consent/demo/">Live demo<span class="sr-only">: Simple Vanilla Cookie Consent</span> <span aria-hidden="true">↗</span></a>
+                        <a href="https://github.com/cntran/simple-vanilla-cookie-consent">Source<span class="sr-only">: Simple Vanilla Cookie Consent</span> <span aria-hidden="true">↗</span></a>
                     </p>
                 </div>
             </article>
