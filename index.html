@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Craig Tran — Web &amp; Software Engineer</title>
+    <meta name="description" content="Craig Tran is a web and software engineer who builds fast, accessible websites and the tooling behind them.">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Craig Tran — Web &amp; Software Engineer">
+    <meta property="og:description" content="Fast, accessible websites and the tooling behind them.">
+    <meta property="og:url" content="https://cntran.github.io/">
+    <meta property="og:image" content="https://cntran.github.io/assets/img/northwater.jpg">
+    <meta name="color-scheme" content="light dark">
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+    <a class="skip" href="#main">Skip to content</a>
+
+    <header class="site-header wrap">
+        <a class="brand" href="#top">Craig Tran</a>
+        <nav aria-label="Main">
+            <ul>
+                <li><a href="#work">Work</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="main">
+        <section class="hero wrap" id="top" aria-labelledby="hero-title">
+            <p class="eyebrow">Web &amp; software engineer</p>
+            <h1 id="hero-title">I build fast, accessible websites and the software behind them.</h1>
+            <p class="lead">From Figma file to finished site: custom WordPress themes, clean front-end code, and the automation that keeps builds consistent.</p>
+            <p class="actions">
+                <a class="button" href="#work">See my work</a>
+                <a class="text-link" href="#contact">Get in touch</a>
+            </p>
+        </section>
+
+        <section class="section wrap" id="work" aria-labelledby="work-title">
+            <h2 id="work-title" class="section-title">Selected work</h2>
+
+            <article class="project">
+                <a class="project__media" href="https://cntran.github.io/northwater-wp-theme/" tabindex="-1" aria-hidden="true">
+                    <img src="assets/img/northwater-800.jpg" srcset="assets/img/northwater-800.jpg 800w, assets/img/northwater.jpg 1200w" sizes="(min-width: 56rem) 34rem, 100vw" width="1200" height="680" alt="" loading="lazy">
+                </a>
+                <div class="project__body">
+                    <p class="project__kind">Nonprofit · WordPress theme</p>
+                    <h3>Northwater Conservancy</h3>
+                    <p>A 26-page site for a fictional lake and forest conservation nonprofit. Editors build every page from flexible content sections, and projects are filtered by focus area.</p>
+                    <ul class="highlights">
+                        <li>Hero carousel, expanding focus-area panels and a news slider, all in vanilla JavaScript</li>
+                        <li>Custom project post type with taxonomy-driven colour coding</li>
+                        <li>Fluid type from phone to 1728px desktop, WCAG AA contrast throughout</li>
+                    </ul>
+                    <ul class="tags" aria-label="Built with">
+                        <li>WordPress</li><li>PHP</li><li>ACF Pro</li><li>Tailwind CSS</li><li>JavaScript</li>
+                    </ul>
+                    <p class="links">
+                        <a href="https://cntran.github.io/northwater-wp-theme/">Live demo<span class="sr-only">: Northwater Conservancy</span> <span aria-hidden="true">↗</span></a>
+                        <a href="https://github.com/cntran/northwater-wp-theme">Source<span class="sr-only">: Northwater Conservancy</span> <span aria-hidden="true">↗</span></a>
+                    </p>
+                </div>
+            </article>
+
+            <article class="project">
+                <a class="project__media" href="https://cntran.github.io/halvard-wp-theme/" tabindex="-1" aria-hidden="true">
+                    <img src="assets/img/halvard-800.jpg" srcset="assets/img/halvard-800.jpg 800w, assets/img/halvard.jpg 1200w" sizes="(min-width: 56rem) 34rem, 100vw" width="1200" height="680" alt="" loading="lazy">
+                </a>
+                <div class="project__body">
+                    <p class="project__kind">Professional services · WordPress theme</p>
+                    <h3>Halvard Advisory</h3>
+                    <p>A site for a fictional independent advisory firm: services, team, case studies and clients, with a calm, typographic design built for reading.</p>
+                    <ul class="highlights">
+                        <li>Accessible accordions, jump-link sections and a pausable client marquee</li>
+                        <li>Contact form with server-side validation, nonce and honeypot spam protection</li>
+                        <li>Seeded from a single JSON file, so the whole site rebuilds in one command</li>
+                    </ul>
+                    <ul class="tags" aria-label="Built with">
+                        <li>WordPress</li><li>PHP</li><li>ACF Pro</li><li>Tailwind CSS</li><li>PHPUnit</li>
+                    </ul>
+                    <p class="links">
+                        <a href="https://cntran.github.io/halvard-wp-theme/">Live demo<span class="sr-only">: Halvard Advisory</span> <span aria-hidden="true">↗</span></a>
+                        <a href="https://github.com/cntran/halvard-wp-theme">Source<span class="sr-only">: Halvard Advisory</span> <span aria-hidden="true">↗</span></a>
+                    </p>
+                </div>
+            </article>
+        </section>
+
+        <section class="section wrap about" id="about" aria-labelledby="about-title">
+            <h2 id="about-title" class="section-title">About</h2>
+            <div class="about__grid">
+                <div class="about__text">
+                    <p>I'm Craig Tran, a web and software engineer. I like the whole path from design to production: reading a design closely, choosing a structure that editors can live with, and writing code that stays easy to change.</p>
+                    <p>Most of my recent work is custom WordPress: themes built from Figma designs, flexible content models instead of page builders, and a build process with linting, tests and automated accessibility and layout checks, so every site ships to the same standard.</p>
+                    <p>I care about performance, accessibility and plain, maintainable code, and I'm always happy to talk about a new project.</p>
+                </div>
+                <dl class="skills">
+                    <div><dt>Languages</dt><dd>PHP, JavaScript, HTML, CSS, SQL</dd></div>
+                    <div><dt>Web</dt><dd>WordPress, ACF, Tailwind CSS, responsive design, WCAG accessibility</dd></div>
+                    <div><dt>Tooling</dt><dd>Node.js, esbuild, Composer, WP-CLI, Git &amp; GitHub</dd></div>
+                    <div><dt>Quality</dt><dd>PHPUnit, ESLint, PHPCS, automated browser checks</dd></div>
+                </dl>
+            </div>
+        </section>
+
+        <section class="section wrap contact" id="contact" aria-labelledby="contact-title">
+            <h2 id="contact-title" class="section-title">Contact</h2>
+            <p class="contact__lead">Have a project in mind, or want to work together? I'd like to hear from you.</p>
+            <p><a class="contact__email" href="mailto:cntran@gmail.com">cntran@gmail.com</a></p>
+            <ul class="contact__links">
+                <li><a href="https://www.linkedin.com/in/craig-tran-505053a/">LinkedIn <span aria-hidden="true">↗</span></a></li>
+                <li><a href="https://github.com/cntran">GitHub <span aria-hidden="true">↗</span></a></li>
+            </ul>
+        </section>
+    </main>
+
+    <footer class="site-footer wrap">
+        <p>© 2026 Craig Tran</p>
+        <p><a href="#top">Back to top <span aria-hidden="true">↑</span></a></p>
+    </footer>
+</body>
+</html>
