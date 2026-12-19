@@ -19,3 +19,11 @@ stylesheet that lays the page out as a two-page resume.
   "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" --headless=new \
     --no-pdf-header-footer --print-to-pdf=assets/craig-tran-resume.pdf http://localhost:8766/
   ```
+
+## Email addresses
+
+The page uses `cntran+resume@gmail.com` (subject "Hello from your website") and
+the PDF uses `cntran+pdf@gmail.com` (subject "Re: your resume"), so mail can be
+traced to where it came from. The PDF address is a `print-only` link next to
+the `no-print` one in the header; keep both when editing.
+
