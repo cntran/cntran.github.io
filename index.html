@@ -3,11 +3,11 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Craig Tran — Web &amp; Software Engineer</title>
-    <meta name="description" content="Craig Tran is a web and software engineer who builds fast, accessible websites and the tooling behind them.">
-    <meta property="og:type" content="website">
-    <meta property="og:title" content="Craig Tran — Web &amp; Software Engineer">
-    <meta property="og:description" content="Fast, accessible websites and the tooling behind them.">
+    <title>Craig Tran — Senior Software Developer</title>
+    <meta name="description" content="Craig Tran: senior software developer with 20+ years building web applications, APIs, data integrations and hosting. Experience, skills, projects and contact.">
+    <meta property="og:type" content="profile">
+    <meta property="og:title" content="Craig Tran — Senior Software Developer">
+    <meta property="og:description" content="Senior software developer: web applications, APIs, data integrations and hosting.">
     <meta property="og:url" content="https://cntran.github.io/">
     <meta property="og:image" content="https://cntran.github.io/assets/img/northwater.jpg">
     <meta name="color-scheme" content="light dark">
@@ -21,42 +21,116 @@
         <a class="brand" href="#top">Craig Tran</a>
         <nav aria-label="Main">
             <ul>
-                <li><a href="#work">Work</a></li>
-                <li><a href="#about">About</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
                 <li><a href="#contact">Contact</a></li>
             </ul>
         </nav>
     </header>
 
     <main id="main">
-        <section class="hero wrap" id="top" aria-labelledby="hero-title">
-            <p class="eyebrow">Web &amp; software engineer</p>
-            <h1 id="hero-title">I build fast, accessible websites and the software behind them.</h1>
-            <p class="lead">From Figma file to finished site: custom WordPress themes, clean front-end code, and the automation that keeps builds consistent.</p>
-            <p class="actions">
-                <a class="button" href="#work">See my work</a>
+        <!-- Resume header -->
+        <section class="intro wrap" id="top" aria-labelledby="name">
+            <h1 id="name">Craig Tran</h1>
+            <p class="role">Senior Software Developer · Web Applications &amp; Data Integrations</p>
+            <ul class="meta">
+                <li>Tustin, CA</li>
+                <li><a href="mailto:cntran@gmail.com">cntran@gmail.com</a></li>
+                <li><a href="https://www.linkedin.com/in/craig-tran-505053a/">LinkedIn</a></li>
+                <li><a href="https://github.com/cntran">GitHub</a></li>
+            </ul>
+            <p class="summary">Software developer with 20+ years of experience building and running web applications. Lead developer for SDBX Studio since 2010, building and hosting 100+ client sites and maintaining real estate MLS data integrations. Previously senior software architect at ClientPoint, where I led clientpoint.me from build to launch. Comfortable across the stack: PHP and Ruby on Rails back ends, JavaScript and React front ends, MySQL and MongoDB data, and the hosting and operations that keep it all running.</p>
+            <p class="actions no-print">
+                <a class="button" href="assets/craig-tran-resume.pdf" download>Download PDF</a>
                 <a class="text-link" href="#contact">Get in touch</a>
             </p>
         </section>
 
-        <section class="section wrap" id="work" aria-labelledby="work-title">
-            <h2 id="work-title" class="section-title">Selected work</h2>
+        <!-- Experience -->
+        <section class="section wrap" id="experience" aria-labelledby="experience-title">
+            <h2 id="experience-title" class="section-title">Experience</h2>
+
+            <article class="entry">
+                <header class="entry__head">
+                    <h3>Lead Developer · SDBX Studio</h3>
+                    <p class="entry__when">May 2010 – Present</p>
+                </header>
+                <p class="entry__where">Truckee, CA · Independent contractor</p>
+                <ul class="entry__points">
+                    <li>Scope, build and maintain 100+ client websites with custom themes and plugins (PHP, ACF, Gutenberg, Tailwind CSS).</li>
+                    <li>Developed idxgamechanger.com, a real estate listings site built with Ruby on Rails, MongoDB, Heroku and S3.</li>
+                    <li>Migrated its MLS feeds from RETS to the RESO Web API, and maintain integrations with major MLS sources in the Lake Tahoe and Northern Nevada region.</li>
+                    <li>Manage client hosting on WP Engine and DNS on Cloudflare; test releases on staging before production and troubleshoot outages and performance problems.</li>
+                    <li>Mentor a junior developer and review their code; work with two designers to turn Figma designs into working sites.</li>
+                </ul>
+            </article>
+
+            <article class="entry">
+                <header class="entry__head">
+                    <h3>Senior Software Architect · ClientPoint</h3>
+                    <p class="entry__when">Jul 2021 – Jul 2022</p>
+                </header>
+                <p class="entry__where">Full-time</p>
+                <ul class="entry__points">
+                    <li>Led clientpoint.me, a LinkedIn-style professional network for ClientPoint users, from build to limited beta launch with a team of 6–10.</li>
+                    <li>Built on a React/Next.js front end with a Redis graph database for user connections.</li>
+                    <li>Built in-app video conferencing with the Amazon Chime SDK, AWS Lambda and S3 storage.</li>
+                </ul>
+            </article>
+
+            <article class="entry">
+                <header class="entry__head">
+                    <h3>ASP.NET Developer · Arbitech</h3>
+                    <p class="entry__when">Oct 2006 – May 2010</p>
+                </header>
+                <p class="entry__where">Irvine, CA · Full-time</p>
+                <ul class="entry__points">
+                    <li>One of four developers in the IT department building the company intranet in ASP.NET.</li>
+                    <li>The intranet served as the company-wide support ticket system, with internal communication features.</li>
+                </ul>
+            </article>
+
+            <article class="entry">
+                <header class="entry__head">
+                    <h3>Software Engineer · Tactical Survey Group, Inc.</h3>
+                    <p class="entry__when">2003 – 2006</p>
+                </header>
+                <ul class="entry__points">
+                    <li>Helped build a web application that gave first responders access to building surveys (panoramic photography and mapping) for a government contractor.</li>
+                </ul>
+            </article>
+        </section>
+
+        <!-- Skills -->
+        <section class="section wrap" id="skills" aria-labelledby="skills-title">
+            <h2 id="skills-title" class="section-title">Skills</h2>
+            <dl class="skills">
+                <div><dt>Languages &amp; frameworks</dt><dd>PHP, Ruby on Rails, JavaScript, React, Next.js, HTML, CSS, MVC architecture, RESTful APIs</dd></div>
+                <div><dt>Data</dt><dd>MySQL, MongoDB, Redis, Sidekiq, MLS data feeds (RETS, RESO Web API)</dd></div>
+                <div><dt>Cloud &amp; operations</dt><dd>AWS (S3, Lambda), Heroku, WP Engine, Cloudflare DNS, Mailgun, staging-to-production releases, outage troubleshooting</dd></div>
+                <div><dt>Web platforms</dt><dd>WordPress (custom themes and plugins, ACF, Gutenberg), Tailwind CSS, accessibility (WCAG AA)</dd></div>
+                <div><dt>Quality &amp; tooling</dt><dd>Git &amp; GitHub, PHPUnit, ESLint, code review, Node.js build tooling</dd></div>
+                <div><dt>Earlier experience</dt><dd>ASP.NET, IIS, Python (FastAPI), Amazon Chime SDK</dd></div>
+            </dl>
+        </section>
+
+        <!-- Projects -->
+        <section class="section wrap" id="projects" aria-labelledby="projects-title">
+            <h2 id="projects-title" class="section-title">Selected projects</h2>
+            <p class="section-note">Two recent client builds, rebranded with fictional content so the code and live demos can be public.</p>
 
             <article class="project">
                 <a class="project__media" href="https://cntran.github.io/northwater-wp-theme/" tabindex="-1" aria-hidden="true">
-                    <img src="assets/img/northwater-800.jpg" srcset="assets/img/northwater-800.jpg 800w, assets/img/northwater.jpg 1200w" sizes="(min-width: 56rem) 34rem, 100vw" width="1200" height="680" alt="" loading="lazy">
+                    <img src="assets/img/northwater-800.jpg" srcset="assets/img/northwater-800.jpg 800w, assets/img/northwater.jpg 1200w" sizes="(min-width: 56rem) 30rem, 100vw" width="1200" height="680" alt="" loading="lazy">
                 </a>
                 <div class="project__body">
-                    <p class="project__kind">Nonprofit · WordPress theme</p>
                     <h3>Northwater Conservancy</h3>
-                    <p>A 26-page site for a fictional lake and forest conservation nonprofit. Editors build every page from flexible content sections, and projects are filtered by focus area.</p>
-                    <ul class="highlights">
-                        <li>Hero carousel, expanding focus-area panels and a news slider, all in vanilla JavaScript</li>
-                        <li>Custom project post type with taxonomy-driven colour coding</li>
-                        <li>Fluid type from phone to 1728px desktop, WCAG AA contrast throughout</li>
-                    </ul>
-                    <ul class="tags" aria-label="Built with">
-                        <li>WordPress</li><li>PHP</li><li>ACF Pro</li><li>Tailwind CSS</li><li>JavaScript</li>
+                    <p class="project__kind">Content platform · PHP, JavaScript, MySQL, Tailwind CSS</p>
+                    <ul class="entry__points">
+                        <li>Built a 26-page content-managed site with a modular page builder of reusable sections, a custom content type and taxonomy-driven UI.</li>
+                        <li>Wrote interactive components (carousel, expanding panels, slider) in dependency-free JavaScript with keyboard and screen-reader support.</li>
+                        <li>Made the whole site reproducible from a single JSON seed file, and wrote a crawler that exports it to static HTML for hosting.</li>
                     </ul>
                     <p class="links">
                         <a href="https://cntran.github.io/northwater-wp-theme/">Live demo<span class="sr-only">: Northwater Conservancy</span> <span aria-hidden="true">↗</span></a>
@@ -67,19 +141,15 @@
 
             <article class="project">
                 <a class="project__media" href="https://cntran.github.io/halvard-wp-theme/" tabindex="-1" aria-hidden="true">
-                    <img src="assets/img/halvard-800.jpg" srcset="assets/img/halvard-800.jpg 800w, assets/img/halvard.jpg 1200w" sizes="(min-width: 56rem) 34rem, 100vw" width="1200" height="680" alt="" loading="lazy">
+                    <img src="assets/img/halvard-800.jpg" srcset="assets/img/halvard-800.jpg 800w, assets/img/halvard.jpg 1200w" sizes="(min-width: 56rem) 30rem, 100vw" width="1200" height="680" alt="" loading="lazy">
                 </a>
                 <div class="project__body">
-                    <p class="project__kind">Professional services · WordPress theme</p>
                     <h3>Halvard Advisory</h3>
-                    <p>A site for a fictional independent advisory firm: services, team, case studies and clients, with a calm, typographic design built for reading.</p>
-                    <ul class="highlights">
-                        <li>Accessible accordions, jump-link sections and a pausable client marquee</li>
-                        <li>Contact form with server-side validation, nonce and honeypot spam protection</li>
-                        <li>Seeded from a single JSON file, so the whole site rebuilds in one command</li>
-                    </ul>
-                    <ul class="tags" aria-label="Built with">
-                        <li>WordPress</li><li>PHP</li><li>ACF Pro</li><li>Tailwind CSS</li><li>PHPUnit</li>
+                    <p class="project__kind">Business website · PHP, JavaScript, PHPUnit</p>
+                    <ul class="entry__points">
+                        <li>Implemented a design system from Figma as configurable design tokens, with fluid typography and WCAG AA colour contrast.</li>
+                        <li>Built a secure contact form with server-side validation, CSRF nonces and honeypot spam protection, covered by unit tests.</li>
+                        <li>Set up a quality pipeline of linting, coding standards, unit tests and automated browser checks for layout and accessibility.</li>
                     </ul>
                     <p class="links">
                         <a href="https://cntran.github.io/halvard-wp-theme/">Live demo<span class="sr-only">: Halvard Advisory</span> <span aria-hidden="true">↗</span></a>
@@ -89,26 +159,19 @@
             </article>
         </section>
 
-        <section class="section wrap about" id="about" aria-labelledby="about-title">
-            <h2 id="about-title" class="section-title">About</h2>
-            <div class="about__grid">
-                <div class="about__text">
-                    <p>I'm Craig Tran, a web and software engineer. I like the whole path from design to production: reading a design closely, choosing a structure that editors can live with, and writing code that stays easy to change.</p>
-                    <p>Most of my recent work is custom WordPress: themes built from Figma designs, flexible content models instead of page builders, and a build process with linting, tests and automated accessibility and layout checks, so every site ships to the same standard.</p>
-                    <p>I care about performance, accessibility and plain, maintainable code, and I'm always happy to talk about a new project.</p>
-                </div>
-                <dl class="skills">
-                    <div><dt>Languages</dt><dd>PHP, JavaScript, HTML, CSS, SQL</dd></div>
-                    <div><dt>Web</dt><dd>WordPress, ACF, Tailwind CSS, responsive design, WCAG accessibility</dd></div>
-                    <div><dt>Tooling</dt><dd>Node.js, esbuild, Composer, WP-CLI, Git &amp; GitHub</dd></div>
-                    <div><dt>Quality</dt><dd>PHPUnit, ESLint, PHPCS, automated browser checks</dd></div>
-                </dl>
-            </div>
+        <!-- Education -->
+        <section class="section wrap" id="education" aria-labelledby="education-title">
+            <h2 id="education-title" class="section-title">Education</h2>
+            <ul class="education">
+                <li><strong>M.S. Computer Science</strong> · California State University San Marcos · 2008</li>
+                <li><strong>B.S. Biochemistry</strong> · University of California, San Diego · 1999</li>
+            </ul>
         </section>
 
+        <!-- Contact -->
         <section class="section wrap contact" id="contact" aria-labelledby="contact-title">
             <h2 id="contact-title" class="section-title">Contact</h2>
-            <p class="contact__lead">Have a project in mind, or want to work together? I'd like to hear from you.</p>
+            <p class="contact__lead">I'm open to software engineering and web development roles. The best way to reach me is by email.</p>
             <p><a class="contact__email" href="mailto:cntran@gmail.com">cntran@gmail.com</a></p>
             <ul class="contact__links">
                 <li><a href="https://www.linkedin.com/in/craig-tran-505053a/">LinkedIn <span aria-hidden="true">↗</span></a></li>
@@ -119,7 +182,8 @@
 
     <footer class="site-footer wrap">
         <p>© 2026 Craig Tran</p>
-        <p><a href="#top">Back to top <span aria-hidden="true">↑</span></a></p>
+        <p class="no-print"><a href="#top">Back to top <span aria-hidden="true">↑</span></a></p>
     </footer>
+
 </body>
 </html>
