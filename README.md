@@ -6,6 +6,11 @@ A single static page (`index.html`, with its CSS inlined so nothing blocks the
 first paint) with no build step or dependencies. It supports light and dark mode, reduced motion, and a print
 stylesheet that lays the page out as a two-page resume.
 
+Design: retro 8-bit touches (square corners, hard pixel shadows) in traditional
+Japanese colours. Headings and labels use the system monospace font
+(SF Mono, Consolas, Menlo), so there is no web font to load. The print stylesheet
+switches back to the system sans-serif.
+
 ## Updating
 
 - Edit `index.html`. Experience entries are `<article class="entry">` blocks;
