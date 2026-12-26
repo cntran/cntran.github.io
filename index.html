@@ -717,6 +717,10 @@
                 display: none !important;
             }
 
+            .project .entry__points li:nth-child(n+3) {
+                display: none;
+            }
+
             .wrap {
                 width: 100%;
             }
@@ -877,8 +881,7 @@
                 <p class="entry__where">Truckee, CA · Independent contractor</p>
                 <ul class="entry__points">
                     <li>Scope, build and maintain 100+ client websites with custom themes and plugins (PHP, ACF, Gutenberg, Tailwind CSS).</li>
-                    <li>Developed idxgamechanger.com, a real estate listings site built with Ruby on Rails, MongoDB, Heroku and S3.</li>
-                    <li>Migrated its MLS feeds from RETS to the RESO Web API, and maintain integrations with major MLS sources in the Lake Tahoe and Northern Nevada region.</li>
+                    <li>Built and run IDX GameChanger, a real estate IDX platform (Ruby on Rails, MongoDB, Heroku, S3) with integrations to major MLSs in the Lake Tahoe and Northern Nevada region.</li>
                     <li>Manage client hosting on WP Engine and DNS on Cloudflare; test releases on staging before production and troubleshoot outages and performance problems.</li>
                     <li>Designed a Figma-to-WordPress build pipeline for AI coding agents (Claude Code): from Figma frames and a site outline it produces a custom theme with design tokens, seeded content, and lint, unit, layout and accessibility checks that must pass before a build is done.</li>
                     <li>Mentor a junior developer and review their code; work with two designers to turn Figma designs into working sites.</li>
@@ -937,7 +940,25 @@
         <!-- Projects -->
         <section class="section wrap" id="projects" aria-labelledby="projects-title">
             <h2 id="projects-title" class="section-title">Selected projects</h2>
-            <p class="section-note">Recent work with public code. The two websites are client builds made with my AI-agent build pipeline, rebranded with fictional content so the code and live demos can be public.</p>
+            <p class="section-note">IDX GameChanger is a live product whose code is private. The two websites are client builds made with my AI-agent build pipeline, rebranded with fictional content so the code and live demos can be public.</p>
+
+            <article class="project">
+                <a class="project__media" href="https://www.idxgamechanger.com/" tabindex="-1" aria-hidden="true">
+                    <img src="assets/img/idxgamechanger-600.webp" srcset="assets/img/idxgamechanger-600.webp 600w, assets/img/idxgamechanger-1200.webp 1200w" sizes="(min-width: 56rem) 34rem, calc(100vw - 4.5rem)" decoding="async" width="1200" height="680" alt="" loading="lazy">
+                </a>
+                <div class="project__body">
+                    <h3>IDX GameChanger</h3>
+                    <p class="project__kind">Real estate IDX platform · Ruby on Rails, MongoDB, Sidekiq, AWS S3, Heroku</p>
+                    <ul class="entry__points">
+                        <li>Imports listings from five Lake Tahoe and Northern Nevada MLSs into one central repository with background workers; moved three of the feeds from RETS to the RESO Web API.</li>
+                        <li>Serves realtor websites through a versioned REST API with per-key rate limiting, and a WordPress plugin that shows listings as search-engine-visible pages instead of a framed feed.</li>
+                        <li>Merges the same property listed in several MLSs using conservative matching, and syncs listing photos to S3 with jobs that retry failed downloads.</li>
+                    </ul>
+                    <p class="links">
+                        <a href="https://www.idxgamechanger.com/">Live site<span class="sr-only">: IDX GameChanger</span> <span aria-hidden="true">↗</span></a>
+                    </p>
+                </div>
+            </article>
 
             <article class="project">
                 <a class="project__media" href="https://cntran.github.io/northwater-wp-theme/" tabindex="-1" aria-hidden="true">
@@ -986,8 +1007,8 @@
                     <p class="project__kind">Accessibility auditor · Node.js, Express, Puppeteer, axe-core</p>
                     <ul class="entry__points">
                         <li>Crawls a whole site (links, sitemaps and robots.txt rules) and tests every page against WCAG 2.2 A/AA/AAA in parallel headless browsers.</li>
-                        <li>Adds checks automated rules miss: reflow at 320px, visible keyboard focus and keyboard traps.</li>
                         <li>Produces a client-ready PDF report with severity-ranked, de-duplicated findings, plus an interactive developer checklist that works offline; blocks private-network URLs to prevent SSRF.</li>
+                        <li>Adds checks automated rules miss: reflow at 320px, visible keyboard focus and keyboard traps.</li>
                     </ul>
                     <p class="links">
                         <a href="https://cntran.github.io/wcag-audit-tool/samples/w3c-bad-demo-report.pdf">Sample report<span class="sr-only">: WCAG Audit Tool</span> <span aria-hidden="true">↗</span></a>
