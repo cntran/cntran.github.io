@@ -654,7 +654,7 @@
 
             body {
                 font-size: 9.5pt;
-                line-height: 1.4;
+                line-height: 1.36;
                 background: #fff;
             }
 
@@ -880,6 +880,7 @@
                     <li>Developed idxgamechanger.com, a real estate listings site built with Ruby on Rails, MongoDB, Heroku and S3.</li>
                     <li>Migrated its MLS feeds from RETS to the RESO Web API, and maintain integrations with major MLS sources in the Lake Tahoe and Northern Nevada region.</li>
                     <li>Manage client hosting on WP Engine and DNS on Cloudflare; test releases on staging before production and troubleshoot outages and performance problems.</li>
+                    <li>Designed a Figma-to-WordPress build pipeline for AI coding agents (Claude Code): from Figma frames and a site outline it produces a custom theme with design tokens, seeded content, and lint, unit, layout and accessibility checks that must pass before a build is done.</li>
                     <li>Mentor a junior developer and review their code; work with two designers to turn Figma designs into working sites.</li>
                 </ul>
             </article>
@@ -928,7 +929,7 @@
                 <div><dt>Data</dt><dd>MySQL, MongoDB, Redis, Sidekiq, MLS data feeds (RETS, RESO Web API)</dd></div>
                 <div><dt>Cloud &amp; operations</dt><dd>AWS (S3, Lambda), Heroku, WP Engine, Cloudflare DNS, Mailgun, staging-to-production releases, outage troubleshooting</dd></div>
                 <div><dt>Web platforms</dt><dd>WordPress (custom themes and plugins, ACF, Gutenberg), Tailwind CSS, accessibility (WCAG AA)</dd></div>
-                <div><dt>Quality &amp; tooling</dt><dd>Git &amp; GitHub, PHPUnit, ESLint, Puppeteer, axe-core, code review, Node.js build tooling</dd></div>
+                <div><dt>Quality &amp; tooling</dt><dd>Git &amp; GitHub, PHPUnit, ESLint, Puppeteer, axe-core, code review, Node.js build tooling, AI-assisted development (Claude Code)</dd></div>
                 <div><dt>Earlier experience</dt><dd>ASP.NET, IIS, Python (FastAPI), Amazon Chime SDK</dd></div>
             </dl>
         </section>
@@ -936,7 +937,7 @@
         <!-- Projects -->
         <section class="section wrap" id="projects" aria-labelledby="projects-title">
             <h2 id="projects-title" class="section-title">Selected projects</h2>
-            <p class="section-note">Recent work with public code. The two websites are client builds, rebranded with fictional content so the code and live demos can be public.</p>
+            <p class="section-note">Recent work with public code. The two websites are client builds made with my AI-agent build pipeline, rebranded with fictional content so the code and live demos can be public.</p>
 
             <article class="project">
                 <a class="project__media" href="https://cntran.github.io/northwater-wp-theme/" tabindex="-1" aria-hidden="true">
@@ -944,7 +945,7 @@
                 </a>
                 <div class="project__body">
                     <h3>Northwater Conservancy</h3>
-                    <p class="project__kind">Content platform · PHP, JavaScript, MySQL, Tailwind CSS</p>
+                    <p class="project__kind">Content platform · WordPress, PHP, ACF, Tailwind CSS, vanilla JS</p>
                     <ul class="entry__points">
                         <li>Built a 26-page content-managed site with a modular page builder of reusable sections, a custom content type and taxonomy-driven UI.</li>
                         <li>Wrote interactive components (carousel, expanding panels, slider) in dependency-free JavaScript with keyboard and screen-reader support.</li>
@@ -963,7 +964,7 @@
                 </a>
                 <div class="project__body">
                     <h3>Halvard Advisory</h3>
-                    <p class="project__kind">Business website · PHP, JavaScript, PHPUnit</p>
+                    <p class="project__kind">Business website · WordPress, PHP, ACF, Tailwind CSS, PHPUnit</p>
                     <ul class="entry__points">
                         <li>Implemented a design system from Figma as configurable design tokens, with fluid typography and WCAG AA colour contrast.</li>
                         <li>Built a secure contact form with server-side validation, CSRF nonces and honeypot spam protection, covered by unit tests.</li>
